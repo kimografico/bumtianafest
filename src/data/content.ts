@@ -117,7 +117,7 @@ export const WORKSHOPS_DATA: Workshop[] = [
     title: "Taller de Percussió",
     category: "compartit",
     instructor: "Marc Vila",
-    location: "Plaça del Coro",
+    location: "Plaça de la Vila",
     shortDesc:
       "El balafó, el djembé, la darbuka, l'ago-go… Coneixeu aquests instruments? Veniu a descobrir els seus sons i creem música plegats!",
     fullDesc:
@@ -140,7 +140,7 @@ export const WORKSHOPS_DATA: Workshop[] = [
     title: "Espai Nadons",
     category: "compartit",
     instructor: "Eva Campmajor & Sílvia Espinosa",
-    location: "Jardí Lola Anglada",
+    location: "Sala Petita del Casal",
     shortDesc:
       "Un espai perquè els més petits també en puguin gaudir amb les seves famílies. Amb Eva Campmajor i Sílvia Espinosa, de l'Escola Bressol El Més Petit de Tots i El Petit Paradís.",
     fullDesc:
@@ -211,6 +211,7 @@ export const VENUES_DATA: Venue[] = [
     activities: [
       "Acollida i Entrega de Polseres (09.30 h)",
       "Taller Natura: Jardineria & Cura de la Terra (10.00 h - 12.00 h)",
+      "Taller de Percussió en Família (10.00 h - 12.00 h)",
       "Punt d'Informació Oficial",
     ],
     walkingFromCenter: "0 min (Punt Central)",
@@ -242,24 +243,14 @@ export const VENUES_DATA: Venue[] = [
     coordinates: { lat: 0, lng: 0 },
   },
   {
-    id: "placa-coro",
-    name: "Plaça del Coro",
-    type: "Espai a l'aire lliure & Percussió",
-    address: "Plaça del Coro de Tiana",
-    description: "Espai obert per al taller de percussió en família.",
-    activities: ["Taller de Percussió en Família (10.00 h - 12.00 h)"],
-    walkingFromCenter: "A determinar",
-    coordinates: { lat: 0, lng: 0 },
-  },
-  {
-    id: "parc-lola-anglada",
-    name: "Jardí Lola Anglada",
-    type: "Parc Infantil & Espai de Joc",
-    address: "Jardí Lola Anglada, Tiana",
+    id: "sala-petita-casal",
+    name: "Sala Petita del Casal",
+    type: "Espai Interior & Primera Infància",
+    address: "El Casal, Av. Isaac Albéniz 8-10, Tiana",
     description:
-      "El que va ser el jardí romàntic de la casa de la Lola Anglada i on va fer moltes de les seves creacions.",
+      "Sala interior i acollidora d'El Casal de Tiana, adaptada per a nadons i les seves famílies.",
     activities: ["Espai Nadons (10.00 h - 12.00 h)"],
-    walkingFromCenter: "A determinar",
+    walkingFromCenter: "1 min a peu (Plaça de la Vila)",
     coordinates: { lat: 0, lng: 0 },
   },
   {
@@ -298,7 +289,7 @@ export const SCHEDULE_DATA: ScheduleItem[] = [
     time: "10.00 h - 12.00 h",
     title: "Taller de Percussió",
     category: "tallers",
-    location: "Plaça del Coro",
+    location: "Plaça de la Vila",
     description:
       "El balafó, el djembé, la darbuka, l'ago-go... Creació d'una orquestra de percussió en família.",
     badge: "Taller",
@@ -443,7 +434,7 @@ export const FAQ_DATA = [
   },
   {
     q: "Els espais estan adaptats per a cotxets i mobilitat reduïda?",
-    a: "Sí, tots els espais municipals seleccionats (Plaça de la Vila, Sala Albéniz, Can Baratau, Plaça del Coro, Jardí Lola Anglada, Parc de l'Antic Camp de Futbol) disposen d'accessos adaptats i zones d'aparcament de cotxets.",
+    a: "Sí, tots els espais municipals seleccionats (Plaça de la Vila, Sala Albéniz, Can Baratau, Sala Petita del Casal, Parc de l'Antic Camp de Futbol) disposen d'accessos adaptats i zones d'aparcament de cotxets.",
   },
 ];
 
